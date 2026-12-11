@@ -1,0 +1,24 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Make a cup of tea",
+      "completed": true
+    },
+    {
+      "id": "2",
+      "title": "Plan one small thing for today",
+      "completed": true
+    },
+    {
+      "id": "3",
+      "title": "Step outside for a little fresh air",
+      "completed": false
+    },
+    {
+      "title": "Read 5 minutes",
+      "completed": false,
+      "id": "UDLmLKP"
+    }
+  ]
+}
